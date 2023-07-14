@@ -1,0 +1,1 @@
+the latest stable version can be found on the branch : **take-care**
